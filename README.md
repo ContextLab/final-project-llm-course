@@ -207,10 +207,10 @@ Submit a **well-documented Jupyter notebook** that:
 
 ### 2. Presentation (Due Week 10)
 
-Create a **10-12 minute video presentation** and present it in class:
+Create a **8-10 minute video presentation** and present it in class:
 
 - **Video submission**: Upload to YouTube (unlisted is fine) and include the link in your writeup
-- **In-class component**: Be prepared to present your video and lead a 5-10 minute discussion/Q&A
+- **In-class component**: Be prepared to present your video and lead a brief (2-3 minute) Q&A
 - **Content**: Cover motivation, approach, key results, insights, and limitations
 - **Visuals**: Use slides, demos, visualizations—make it engaging and clear
 - **Team participation**: All team members should contribute to the presentation
@@ -426,7 +426,8 @@ This assignment is submitted via **GitHub Classroom**. Follow these steps:
 
 ### Deadlines
 
-- **Final Submission (Code, Writeup, Presentation)**: March 8, 2027 at 11:59 PM EST
+- **In-class presentation**: Monday, March 8, 2027, during class
+- **Final versions of everything (code, writeup, video link)**: March 8, 2027 at 11:59 PM EST
 
 ## Technical Requirements
 
