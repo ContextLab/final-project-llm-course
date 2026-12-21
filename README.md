@@ -2,7 +2,7 @@
 
 > **Accept this assignment:** [GitHub Classroom Link](https://classroom.github.com/a/IFw74DY7)
 >
-> **Due:** March 9, 2026 at 11:59 PM EST
+> **Due:** March 8, 2027 at 11:59 PM EST
 >
 > Click the link above to create your private repository for this assignment. Complete your work in Google Colab, then push your notebook, writeup, and presentation to the repository before the deadline.
 
@@ -21,7 +21,7 @@ This is your chance to:
 - Build a portfolio piece that demonstrates your AI/ML capabilities
 - Potentially contribute to ongoing research in the field
 
-You will work in **teams of 2-3 students** over **4 weeks (Weeks 7-10)**, leveraging your combined skills and interests to tackle problems that would be challenging for any individual. The collaborative nature of this project mirrors real-world research and industry practices.
+You will work in **teams of 2-3 students** over **3 weeks (February 15 to March 8, Weeks 7-10)**, leveraging your combined skills and interests to tackle problems that would be challenging for any individual. The collaborative nature of this project mirrors real-world research and industry practices.
 
 ## Learning Objectives
 
@@ -37,7 +37,7 @@ By completing this project, you will:
 
 ## Project Scope
 
-Your project should represent approximately **4 weeks of focused work for a team of 2-3 students (Weeks 7-10)**. This translates to roughly 15-20 hours per person per week, though the actual time investment may vary based on your background and the project's complexity.
+Your project should represent approximately **3 weeks of focused work for a team of 2-3 students (Weeks 7-10)**. This translates to roughly 15-20 hours per person per week, though the actual time investment may vary based on your background and the project's complexity.
 
 ### Scale and Ambition
 
@@ -250,7 +250,7 @@ Write clearly and concisely. Think of this as a mini research paper suitable for
 
 ## Timeline and Milestones
 
-### Weeks 7–8: Team Formation and Brainstorming
+### Week 7 (February 15–21): Team Formation and Brainstorming
 - Form teams of 2-3 students
 - Brainstorm project ideas
 - Review recent papers and existing systems for inspiration
@@ -259,18 +259,18 @@ Write clearly and concisely. Think of this as a mini research paper suitable for
 - Consider meeting with the instructor early on to ensure your project is appropriately scoped
 - **Deliverable**: Team formed, project idea identified
 
-### Week 9: Core Development and Iteration
+### Week 8 (February 22–28): Core Development and Iteration
 - Implement main technical components
 - Run experiments and collect results
 - Iterate based on findings—adjust approaches as needed
 - Begin drafting writeup and presentation materials
 - **Deliverable**: Major progress on implementation, preliminary results
 
-### Week 10: Final Push and Presentations
+### Weeks 9–10 (March 1–8): Final Push and Presentations
 - Finalize code and ensure reproducibility
 - Complete all experiments and analysis
 - Finish writeup and presentation video
-- Present to class and engage in discussions
+- Present to class on Monday, March 8 and engage in discussions
 - **Deliverable**: All final materials submitted, presentation delivered
 
 ## Grading Rubric
@@ -426,7 +426,7 @@ This assignment is submitted via **GitHub Classroom**. Follow these steps:
 
 ### Deadlines
 
-- **Final Submission (Code, Writeup, Presentation)**: March 9, 2026 at 11:59 PM EST
+- **Final Submission (Code, Writeup, Presentation)**: March 8, 2027 at 11:59 PM EST
 
 ## Technical Requirements
 
