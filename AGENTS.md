@@ -24,7 +24,7 @@ final-project-llm-course/
 ## Conventions
 
 - Notebook opens in Colab via badge at top
-- Students fork via GitHub Classroom, not direct clone
+- Students work in the marimo version, `book/content/assignments/final_project.py` in the course repository, opened in molab. The `.ipynb` here is the older Jupyter version.
 - Open-ended project with student-defined scope
 
 ## Anti-Patterns

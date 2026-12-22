@@ -1,10 +1,10 @@
 # Final Project: Your LLM Research Capstone
 
-> **Accept this assignment:** [GitHub Classroom Link](https://classroom.github.com/a/IFw74DY7)
+> **Start here:** [Open the notebook](https://molab.marimo.io/github/ContextLab/llm-course/blob/main/book/content/assignments/final_project.py)
 >
 > **Due:** March 8, 2027 at 11:59 PM EST
 >
-> Click the link above to create your private repository for this assignment. Complete your work in Google Colab, then push your notebook, writeup, and presentation to the repository before the deadline.
+> Click the link above to open the project template in your browser. There is nothing to install.
 
 ---
 
@@ -193,9 +193,9 @@ Your final project must include three key deliverables:
 
 ### 1. Code Implementation (Due Week 10)
 
-Submit a **well-documented Jupyter notebook** that:
+Submit a **well-documented marimo notebook** that:
 
-- **Runs completely in Google Colaboratory** without errors
+- **Runs completely in molab** without errors
 - Includes clear markdown explanations of your approach, decisions, and findings
 - Contains all code necessary to reproduce your results
 - Automatically downloads/loads any required datasets, models, or resources
@@ -281,7 +281,7 @@ Your project will be evaluated holistically, with the final grade broken down as
 - **Technical quality**: Is the code well-written, documented, and reproducible?
 - **Sophistication**: Does it demonstrate mastery of course concepts?
 - **Functionality**: Does it work as intended?
-- **Reproducibility**: Can results be replicated in Colab?
+- **Reproducibility**: Can results be replicated in molab?
 
 ### Results and Analysis (25%)
 - **Rigor**: Are experiments well-designed and thorough?
@@ -398,31 +398,13 @@ Your project can match or exceed these examples. With modern tools and GenAI ass
 
 ## Submission Guidelines
 
-### GitHub Classroom Submission
+### How to Submit
 
-This assignment is submitted via **GitHub Classroom**. Follow these steps:
+1. **Open the template**: [open it in molab](https://molab.marimo.io/github/ContextLab/llm-course/blob/main/book/content/assignments/final_project.py) and sign in with a Google or GitHub account. Press **Fork** so your group has its own copy, and share that copy's link with your group.
+2. **Do the work** in the notebook. Your writeup can be part of the notebook or a separate file.
+3. **Submit on Canvas** before the deadline: the notebook (use the notebook menu to download it as a `.py` file), your writeup, and the link to your video. One person submits for the group.
 
-1. **Accept the assignment**: Click the assignment link provided in Canvas or by your instructor
-   - Repository: [github.com/ContextLab/final-project-llm-course](https://github.com/ContextLab/final-project-llm-course)
-   - This creates your own private repository for the assignment
-
-2. **Clone your repository**: 
-   ```bash
-   git clone https://github.com/ContextLab/final-project-llm-course-YOUR_USERNAME.git
-   ```
-
-3. **Complete your work**: 
-   - Work in Google Colab, Jupyter, or your preferred environment
-   - Save your notebook, writeup, and presentation materials to the repository
-
-4. **Commit and push your changes**:
-   ```bash
-   git add .
-   git commit -m "Complete final project"
-   git push
-   ```
-
-5. **Verify submission**: Check that your latest commit appears in your GitHub repository before the deadline
+molab notebooks can be seen by anyone who has the link, so don't put private data in them.
 
 ### Deadlines
 
@@ -431,13 +413,13 @@ This assignment is submitted via **GitHub Classroom**. Follow these steps:
 
 ## Technical Requirements
 
-### Google Colaboratory Compatibility
-Your project **must run in Google Colab**. This means:
+### Running in molab
+Your project **must run in [molab](https://molab.marimo.io/)**. This means:
 
 - Use publicly accessible datasets (or include download code)
-- Include all installation commands in the notebook (`!pip install ...`)
+- List every package in the notebook's package panel, so molab installs them
 - Don't rely on local files or proprietary data
-- Test in a fresh Colab session before submission
+- Restart the notebook and run it from the top before you submit
 - Consider compute constraints (RAM, GPU availability)
 - Use `!nvidia-smi` to check GPU allocation if needed
 
