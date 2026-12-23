@@ -207,7 +207,7 @@ Submit a **well-documented Jupyter notebook** that:
 
 ### 2. Presentation (Due Week 10)
 
-Create a **8-10 minute video presentation** and present it in class:
+Create an **8-10 minute video presentation** and present it in class:
 
 - **Video submission**: Upload to YouTube (unlisted is fine) and include the link in your writeup
 - **In-class component**: Be prepared to present your video and lead a brief (2-3 minute) Q&A
