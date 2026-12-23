@@ -1,10 +1,10 @@
 # Final Project: Your LLM Research Capstone
 
-> **Accept this assignment:** [GitHub Classroom Link](https://classroom.github.com/a/IFw74DY7)
+> **Getting your repository:** send me your team members' names and GitHub usernames ([details below](#getting-your-repository))
 >
 > **Due:** March 8, 2027 at 11:59 PM EST
 >
-> Click the link above to create your private repository for this assignment. Complete your work in Google Colab, then push your notebook, writeup, and presentation to the repository before the deadline.
+> Complete your work in Google Colab, then push your notebook, writeup, and presentation to the repository before the deadline.
 
 ---
 
@@ -246,6 +246,8 @@ Submit a **2-5 page writeup** (not including references or appendices) structure
 - Cite relevant papers, tools, datasets
 - Follow a consistent citation format (APA, IEEE, etc.)
 
+Please turn in your writeup as a PDF, in the same repository as your notebook.
+
 Write clearly and concisely. Think of this as a mini research paper suitable for a workshop or course anthology.
 
 ## Timeline and Milestones
@@ -274,6 +276,8 @@ Write clearly and concisely. Think of this as a mini research paper suitable for
 - **Deliverable**: All final materials submitted, presentation delivered
 
 ## Grading Rubric
+
+If you meet all of the requirements, you'll earn a solid "B." To move into (potential) "A" territory, you'll need to go above and beyond, or go especially deep into one or more parts of the project. If you're not sure what that might look like, please ask me!
 
 Your project will be evaluated holistically, with the final grade broken down as:
 
@@ -305,6 +309,8 @@ Your project will be evaluated holistically, with the final grade broken down as
 - **Distribution of work**: Did all team members contribute meaningfully?
 - **Integration**: Are components well-integrated into a cohesive whole?
 - **Process**: Did the team work effectively together?
+
+Please fill in the "Team Contributions" section at the end of your notebook. A sentence or two for each person is plenty, and it counts toward your teamwork score. If something isn't working on your team, please tell me (privately is fine) as early as you can, so that we can figure out what to do about it.
 
 **Note**: Exceptional projects that go above and beyond expectations may receive bonus points. Projects that demonstrate novel insights, publishable quality, or significant real-world applicability will be highlighted.
 
@@ -398,17 +404,15 @@ Your project can match or exceed these examples. With modern tools and GenAI ass
 
 ## Submission Guidelines
 
-### GitHub Classroom Submission
+### Getting Your Repository
 
-This assignment is submitted via **GitHub Classroom**. Follow these steps:
+Once you've formed a team, please send me everyone's name and GitHub username. I'll make a private repository for your team, and GitHub will email each of you an invitation. You'll need to accept the invitation before you can push anything.
 
-1. **Accept the assignment**: Click the assignment link provided in Canvas or by your instructor
-   - Repository: [github.com/ContextLab/final-project-llm-course](https://github.com/ContextLab/final-project-llm-course)
-   - This creates your own private repository for the assignment
+1. **Accept the invitation**: Use the link in the email from GitHub
 
-2. **Clone your repository**: 
+2. **Clone your repository** (your team's number is in the email): 
    ```bash
-   git clone https://github.com/ContextLab/final-project-llm-course-YOUR_USERNAME.git
+   git clone https://github.com/ContextLab/final-project-llm-course-team-01.git
    ```
 
 3. **Complete your work**: 
@@ -428,6 +432,8 @@ This assignment is submitted via **GitHub Classroom**. Follow these steps:
 
 - **In-class presentation**: Monday, March 8, 2027, during class
 - **Final versions of everything (code, writeup, video link)**: March 8, 2027 at 11:59 PM EST
+
+Unlike the problem sets, final projects can't be late, and they can't be resubmitted for a regrade (they're due on the last day of class). If you think I've made a mistake in grading your project, please let me know and I'll take another look.
 
 ## Technical Requirements
 

@@ -24,7 +24,7 @@ final-project-llm-course/
 ## Conventions
 
 - Notebook opens in Colab via badge at top
-- Students fork via GitHub Classroom, not direct clone
+- Each team gets a private repository made from this template, by invitation
 - Open-ended project with student-defined scope
 
 ## Anti-Patterns
