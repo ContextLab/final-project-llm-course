@@ -336,7 +336,6 @@ Review all assignments and lectures—they contain techniques, tools, and insigh
 
 ### Finding Datasets
 - [Hugging Face Datasets](https://huggingface.co/datasets)
-- [Papers with Code Datasets](https://paperswithcode.com/datasets)
 - [Google Dataset Search](https://datasetsearch.research.google.com/)
 - [Kaggle Datasets](https://www.kaggle.com/datasets)
 - [Common Crawl](https://commoncrawl.org/)
@@ -346,7 +345,7 @@ Review all assignments and lectures—they contain techniques, tools, and insigh
 Stay current with cutting-edge work:
 - [arXiv cs.CL](https://arxiv.org/list/cs.CL/recent) (Computation and Language)
 - [arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) (Artificial Intelligence)
-- [Papers with Code](https://paperswithcode.com/) (Latest research with code)
+- [Hugging Face Trending Papers](https://huggingface.co/papers/trending) (Latest research with code; replaces Papers with Code)
 - [ACL Anthology](https://aclanthology.org/) (NLP conference papers)
 - [NeurIPS](https://neurips.cc/), [ICML](https://icml.cc/), [ICLR](https://iclr.cc/) (ML conferences)
 
