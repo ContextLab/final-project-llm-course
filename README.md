@@ -325,7 +325,7 @@ The assignments and lectures cover many of the techniques that you might want to
 ### Key Tools and Frameworks
 - **Hugging Face Transformers**: Pre-trained models, tokenizers, fine-tuning pipelines
 - **Hugging Face Datasets**: Access to thousands of datasets
-- **OpenAI API / Anthropic API**: Access to GPT-4, Claude, and other commercial models
+- **OpenAI API / Anthropic API**: Access to GPT, Claude, and other commercial models
 - **LangChain**: Building LLM applications, chains, and agents
 - **FAISS / Pinecone**: Vector databases for retrieval systems
 - **PyTorch / TensorFlow**: Deep learning frameworks
