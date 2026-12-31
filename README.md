@@ -463,7 +463,7 @@ The [syllabus](https://context-lab.com/llm-course/syllabus/) has the full AI pol
 The assignments and lectures cover many of the techniques that you might want to use:
 - **Assignment 1 (ELIZA)**: Rule-based systems, pattern matching, conversation management
 - **Assignment 2 (SPAM)**: Classification, evaluation metrics, text preprocessing
-- **Assignment 3 (Wikipedia)**: Embeddings (LSA, Word2Vec, GloVe, Sentence-BERT, and others), clustering, dimensionality reduction (UMAP)
+- **Assignment 3 (Wikipedia)**: Embeddings (LSA, LDA, Word2Vec, MiniLM), dimensionality reduction (PCA, MDS, UMAP), streaming, Hugging Face jobs
 - **Assignment 4 (Customer Service)**: Semantic search, retrieval, evaluating a retrieval system
 - **Assignment 5 (GPT)**: Model architectures, training from scratch, how transformers work
 
