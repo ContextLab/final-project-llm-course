@@ -18,15 +18,17 @@ You'll have three weeks to work on your project (February 15 to March 8, Weeks 7
 
 ## Learning Objectives
 
-By completing this project, you will:
+By the end of this project, you will be able to:
 
-1. **Connect ideas from across the course**, from rule-based systems (ELIZA) to transformers (GPT), and from embeddings to fine-tuning.
-2. **Design and carry out research**: come up with questions, choose methods, implement them, and evaluate what you find.
-3. **Work with LLM tools and frameworks**, such as Hugging Face, the OpenAI and Anthropic APIs, and PyTorch.
-4. **Use AI tools to take on a bigger project** than you could otherwise finish in the time you have.
-5. **Explain technical work** using code, figures, a video, and a written report.
-6. **Think critically about AI**, including its limitations, biases, ethical implications, and effects on society.
-7. **Work as a team** to divide up tasks and put the pieces back together.
+- Connect ideas from across the course, from rule-based systems (ELIZA) to transformers (GPT), and from embeddings to fine-tuning
+- Design and carry out research: come up with questions, choose methods, implement them, and evaluate what you find
+- Work with LLM tools and frameworks, such as Hugging Face, the OpenAI and Anthropic APIs, and PyTorch
+- Use AI tools to take on a bigger project than you could otherwise finish in the time you have
+- Explain technical work using code, figures, a video, and a written report
+- Think critically about AI, including its limitations, biases, ethical implications, and effects on society
+- Work as a team to divide up tasks and put the pieces back together
+
+---
 
 ## Project Scope
 
@@ -56,6 +58,8 @@ Plan on roughly 15-20 hours per person per week over the three weeks (Weeks 7-10
 ### Finding the Right Balance
 
 As a rule of thumb, your project should have at least 3-4 substantial parts (e.g., you might prepare a dataset, fine-tune a model, come up with a way to evaluate it, and then analyze the results). Each part should take some thought to design and implement. You should also use several of the ideas we've covered in class, and use them correctly. If you're not sure whether your idea is the right size, please come talk to me about it!
+
+---
 
 ## Project Types
 
@@ -113,6 +117,8 @@ Study a question about AI safety, bias, fairness, or how AI affects society.
 - Measuring and reducing bias
 - Analyzing factuality and hallucinations
 - Privacy and security in LLM applications
+
+---
 
 ## Project Ideas
 
@@ -178,6 +184,20 @@ Here are 22 ideas to get you started. You can use one of these, combine a few of
 
 22. **Scientific Hypothesis Generator**: Create a system that reads research papers, identifies gaps, and proposes testable hypotheses. Ask domain experts to evaluate how novel and plausible the hypotheses are.
 
+---
+
+## Example Projects
+
+I made up these examples to give you a sense of what I'm hoping to see (they aren't real student projects):
+
+- **Cognitive bias evaluation framework**: Tests whether LLMs show human-like cognitive biases, and compares different families of models
+- **Domain-adapted medical QA system**: A fine-tuned model that answers medical questions using retrieval augmentation, evaluated against human experts
+- **Interactive mathematical reasoning tutor**: A Socratic dialogue system that guides students through proofs and problem-solving
+- **Multimodal scientific figure understanding**: A system that can interpret graphs, diagrams, and figures from research papers, and answer questions about them
+- **Debate agent with evidence retrieval**: A system that argues positions on controversial topics by finding and citing evidence
+
+---
+
 ## Requirements
 
 Your team will turn in three things: a notebook, a video presentation, and a writeup. All of them are due in Week 10.
@@ -186,7 +206,7 @@ Your team will turn in three things: a notebook, a video presentation, and a wri
 
 Turn in **one notebook** (please fill in the template, `FinalProject_Template.ipynb`). It should:
 
-- Run in Google Colaboratory without errors (see [Technical Requirements](#technical-requirements))
+- Run in Google Colaboratory without errors (see [Notebook Requirements](#notebook-requirements))
 - Contain all of the code we'd need to reproduce your results, including any code that downloads or loads your datasets, models, and other resources
 - Explain your approach, your decisions, and your findings in markdown cells
 - Include figures, tables, and other visualizations of your main findings
@@ -248,6 +268,8 @@ The numbers in your writeup should match the ones in your notebook, so please do
 
 Please turn in your writeup as a PDF named `writeup.pdf`, in the same repository as your notebook. If you include your slides as a PDF, call that file `slides.pdf` so that I know which is which.
 
+---
+
 ## Timeline and Milestones
 
 ### Week 7 (February 15–21): Team Formation and Brainstorming
@@ -273,120 +295,7 @@ Please turn in your writeup as a PDF named `writeup.pdf`, in the same repository
 - Watch the videos together in class on Monday, March 8, and take part in the discussions
 - **Milestone**: Your video is ready by 10:10 AM on March 8, and everything is turned in by 11:59 PM
 
-## Grading Rubric
-
-If you meet all of the requirements, you'll earn a solid "B." To move into (potential) "A" territory, you'll need to go above and beyond, or go especially deep into one or more parts of the project. If you're not sure what that might look like, please ask me!
-
-Everyone on your team will receive the same grade. AI models help me score your notebook and your writeup, and then I look everything over and decide on the final scores. I score your presentation and your teamwork myself. (The [syllabus](https://context-lab.com/llm-course/syllabus/) explains how this works.)
-
-### Implementation (45%)
-- **Functionality**: Does your project do what you say it does?
-- **Sophistication**: Do you use the ideas from the course, and use them correctly? Is the project ambitious enough?
-- **Technical quality**: Is your code well-written and documented?
-- **Reproducibility**: Could somebody else get the same results in Colab?
-
-### Results and Analysis (25%)
-- **Rigor**: Are your experiments well-designed and thorough?
-- **Evaluation**: Did you use appropriate metrics and baselines?
-- **Insights**: What did we learn from your results?
-- **Critical thinking**: Did you think carefully about the limitations, and about what your results mean?
-
-### Presentation (15%)
-- **Clarity**: Is your presentation clear and well-organized?
-- **Engagement**: Would it hold the attention of (and make sense to) somebody who hasn't thought about your topic before?
-- **Completeness**: Does it cover everything listed above?
-- **Participation**: Did everyone on your team contribute?
-
-### Writeup (10%)
-- **Writing quality**: Is it clear, concise, and well-structured?
-- **Completeness**: Are all of the sections there?
-- **Depth**: Is there enough detail and analysis?
-- **References**: Did you cite your sources properly?
-
-### Teamwork and Collaboration (5%)
-- **Distribution of work**: Did everyone make a real contribution?
-- **Integration**: Do the pieces fit together?
-- **Process**: Did you work well together?
-
-Please fill in the "Team Contributions" section at the end of your notebook. A sentence or two for each person is plenty, and it counts toward your teamwork score. I'll also look at what each of you pushed to GitHub. If two of you worked together on one computer, that won't show up on GitHub, so please tell me about it! If something isn't working on your team, please tell me (privately is fine) as early as you can, so that we can figure out what to do about it.
-
-I may also add up to +5 bonus points for a project that goes well beyond what I asked for (e.g., because of a new insight, a result that's worth publishing, or a system that people could really use).
-
-## Resources and Support
-
-### Course Materials
-The assignments and lectures cover many of the techniques that you might want to use:
-- **Assignment 1 (ELIZA)**: Rule-based systems, pattern matching, conversation management
-- **Assignment 2 (SPAM)**: Classification, evaluation metrics, text preprocessing
-- **Assignment 3 (Wikipedia)**: Embeddings (LSA, Word2Vec, GloVe, Sentence-BERT, and others), clustering, dimensionality reduction (UMAP)
-- **Assignment 4 (Customer Service)**: Semantic search, retrieval, evaluating a retrieval system
-- **Assignment 5 (GPT)**: Model architectures, training from scratch, how transformers work
-
-### Key Tools and Frameworks
-- **Hugging Face Transformers**: Pre-trained models, tokenizers, fine-tuning pipelines
-- **Hugging Face Datasets**: Access to thousands of datasets
-- **OpenAI API / Anthropic API**: Access to GPT, Claude, and other commercial models
-- **LangChain**: Building LLM applications, chains, and agents
-- **FAISS / Pinecone**: Vector databases for retrieval systems
-- **PyTorch / TensorFlow**: Deep learning frameworks
-- **Weights & Biases / TensorBoard**: Experiment tracking and visualization
-- **Ollama**: Running open-source models locally
-
-### Finding Datasets
-- [Hugging Face Datasets](https://huggingface.co/datasets)
-- [Google Dataset Search](https://datasetsearch.research.google.com/)
-- [Kaggle Datasets](https://www.kaggle.com/datasets)
-- [Common Crawl](https://commoncrawl.org/)
-- [The Pile](https://pile.eleuther.ai/)
-
-### Recent Research
-- [arXiv cs.CL](https://arxiv.org/list/cs.CL/recent) (Computation and Language)
-- [arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) (Artificial Intelligence)
-- [Hugging Face Trending Papers](https://huggingface.co/papers/trending) (Latest research with code; replaces Papers with Code)
-- [ACL Anthology](https://aclanthology.org/) (NLP conference papers)
-- [NeurIPS](https://neurips.cc/), [ICML](https://icml.cc/), [ICLR](https://iclr.cc/) (ML conferences)
-
-### Getting Help
-- **Discord**: Ask questions, share ideas, and find teammates on our course Discord
-- **Office hours**: Come talk to me about project ideas, problems you're stuck on, or what you have so far
-- **Other teams**: I encourage you to discuss your ideas with other teams
-- **AI tools**: Use ChatGPT, Claude, GitHub Copilot, etc. as much as you'd like, and keep track of what you use them for (you'll need this for your [AI disclaimer](#ai-disclaimer-statement))
-
-## Tips for Success
-
-### Start Early
-Projects like these nearly always take longer than you expect, even with help from AI. If you start early, you'll have time to fix whatever goes wrong.
-
-### Expect Some Things to Fail
-Not everything will work on the first try, and that's normal in research. Leave yourselves enough time to try a few approaches.
-
-### Use AI Tools (and Check What They Do)
-AI tools can help you implement things you haven't built before, write data processing pipelines and boilerplate code, debug tricky errors, understand an unfamiliar library or paper, and brainstorm. You're responsible for whatever you turn in, though, so please test and verify anything that AI writes for you, and make sure that you understand it.
-
-### Choose a Reasonable Scope
-It's better to do one thing really well than three things poorly. If your project turns out to be too ambitious, narrow it down rather than turning in something unfinished.
-
-### Write for Other People
-Somebody smart who isn't an expert on your topic should be able to follow your code, your writeup, and your video.
-
-### Keep Notes
-Keep track of your experiments, decisions, and results as you go. It'll make your writeup much easier, and it'll help you to figure out what worked and why.
-
-### Divide Up the Work
-Some of you may be better at (or more excited about) coding, running experiments, writing, or making figures. It's fine to divide things up that way, but everyone should understand the full project.
-
-### Pick Something You Care About
-You'll be spending a lot of time on this, so choose a project that you're curious about.
-
-## Example Projects
-
-I made up these examples to give you a sense of what I'm hoping to see (they aren't real student projects):
-
-- **Cognitive bias evaluation framework**: Tests whether LLMs show human-like cognitive biases, and compares different families of models
-- **Domain-adapted medical QA system**: A fine-tuned model that answers medical questions using retrieval augmentation, evaluated against human experts
-- **Interactive mathematical reasoning tutor**: A Socratic dialogue system that guides students through proofs and problem-solving
-- **Multimodal scientific figure understanding**: A system that can interpret graphs, diagrams, and figures from research papers, and answer questions about them
-- **Debate agent with evidence retrieval**: A system that argues positions on controversial topics by finding and citing evidence
+---
 
 ## Submission Guidelines
 
@@ -441,38 +350,149 @@ I'll grade the last version you pushed before the final deadline. Unlike the pro
 
 ### AI Disclaimer Statement
 
-Please fill in the "AI disclaimer" section at the end of your notebook. In a few sentences, tell me what your team did versus what AI did (for the code, the writeup, and the video). For example: *"We designed the experiments and wrote the discussion. Claude wrote the plotting code, which we tested and edited. We have all reviewed everything in this submission."* If you didn't use AI, just say so. Once is enough: you don't need to repeat this in your writeup.
+Please fill in the "AI disclaimer" section at the end of your notebook. In a few sentences, tell me what your team did versus what AI did (for the code, the writeup, and the video). For example: *"We designed the experiments and wrote the discussion. Claude wrote the plotting code, which we tested and edited. We have all reviewed everything in this submission."* If you didn't use AI, just say so. If you worked with anybody outside of your team, please list their names here too. Once is enough: you don't need to repeat this in your writeup.
 
-## Technical Requirements
+### Notebook Requirements
 
-### Google Colaboratory Compatibility
-Your project must run in Google Colab. This means:
+Your notebook must run in Google Colab. Please test it in a fresh Colab session before you turn it in.
 
-- Use publicly accessible datasets (or include code that downloads them)
+**Setup and data:**
 - Include all of your installation commands in the notebook (`!pip install ...`)
-- Don't rely on local files or proprietary data
-- Test your notebook in a fresh Colab session before you turn it in
-- Keep Colab's limits in mind (e.g., RAM and GPU availability). You can use `!nvidia-smi` to check which GPU you have.
-
-### Model and Data Accessibility
-- Use open-source models (e.g., from Hugging Face). If your project needs an API key, explain how to get one. (Please don't put the key itself in your notebook!)
-- For large models, use quantized versions or API access
+- Use publicly accessible datasets (or include code that downloads them)
 - Include code that downloads your datasets automatically
+- Don't rely on local files or proprietary data
 - Describe any steps that need to be done by hand
 
-### Reproducibility
+**Models:**
+- Use open-source models (e.g., from Hugging Face). If your project needs an API key, explain how to get one. (Please don't put the key itself in your notebook!)
+- For large models, use quantized versions or API access
+- Keep Colab's limits in mind (e.g., RAM and GPU availability). You can use `!nvidia-smi` to check which GPU you have.
+
+**Reproducibility:**
 - Set random seeds
 - Include version numbers for key libraries
 - Save and load model checkpoints appropriately
 - Document your hyperparameters
 
-### Documentation
-- Use markdown cells to explain your approach
+**Documentation:**
 - Include docstrings for your functions
 - Comment any complicated sections of code
 - Include a table of contents if your notebook is long (the template already has one)
 - Consider adding a "Quick Start" section at the top of your notebook, which shows somebody else how to try out your project. This is a suggestion, not a requirement.
 
+### Before You Submit
+
+- [ ] The notebook runs in a fresh Colab session without errors, and all of its outputs (including the figures) are saved
+- [ ] You've compared your approach with at least one baseline, and you didn't test it on the same examples that you used to build it
+- [ ] You've gone through a few specific failures, and described the main limitations of your approach
+- [ ] Your writeup is saved as `writeup.pdf` (2-5 pages, not including references or appendices), and its numbers match the ones in your notebook
+- [ ] Your video is 8-10 minutes long, and everybody on your team contributed to it
+- [ ] The link to your video is at the top of your notebook and in your writeup, and it works in a private browser window
+- [ ] There aren't any API keys in your notebook
+- [ ] The "Team Contributions" and "AI disclaimer" sections are filled in
+- [ ] You can see your finished notebook and your writeup in your team's repository on GitHub
+
+---
+
+## Grading Rubric
+
+If you meet all of the requirements, you'll earn a solid "B." To move into (potential) "A" territory, you'll need to go above and beyond, or go especially deep into one or more parts of the project. If you're not sure what that might look like, please ask me!
+
+Everyone on your team will receive the same grade. AI models help me score your notebook and your writeup, and then I look everything over and decide on the final scores. I score your presentation and your teamwork myself. (The [syllabus](https://context-lab.com/llm-course/syllabus/) explains how this works.)
+
+| Component | Weight | Criteria |
+|-|-|-|
+| **Implementation** | 45% | Your project does what you say it does; it's ambitious enough, and uses ideas from the course correctly; the code is well-written and documented; somebody else could get the same results in Colab |
+| **Results and Analysis** | 25% | Well-designed and thorough experiments; appropriate metrics and baselines; what we learned from your results; careful thinking about the limitations, and about what your results mean |
+| **Presentation** | 15% | Clear and well-organized; holds the attention of (and makes sense to) somebody who hasn't thought about your topic before; covers everything listed [above](#2-presentation); everyone on your team contributed |
+| **Writeup** | 10% | Clear, concise, and well-structured; has all of the sections; enough detail and analysis; sources are cited properly |
+| **Teamwork and Collaboration** | 5% | Everyone made a real contribution; the pieces fit together; you worked well together |
+
+Please fill in the "Team Contributions" section at the end of your notebook. A sentence or two for each person is plenty, and it counts toward your teamwork score. I'll also look at what each of you pushed to GitHub. If two of you worked together on one computer, that won't show up on GitHub, so please tell me about it! If something isn't working on your team, please tell me (privately is fine) as early as you can, so that we can figure out what to do about it.
+
+**Bonus points:** I may also add up to +5 bonus points for a project that goes well beyond what I asked for (e.g., because of a new insight, a result that's worth publishing, or a system that people could really use).
+
+---
+
+## Tips for Success
+
+### Start Early
+Projects like these nearly always take longer than you expect, even with help from AI. If you start early, you'll have time to fix whatever goes wrong.
+
+### Expect Some Things to Fail
+Not everything will work on the first try, and that's normal in research. Leave yourselves enough time to try a few approaches.
+
+### Choose a Reasonable Scope
+It's better to do one thing really well than three things poorly. If your project turns out to be too ambitious, narrow it down rather than turning in something unfinished.
+
+### Write for Other People
+Somebody smart who isn't an expert on your topic should be able to follow your code, your writeup, and your video.
+
+### Keep Notes
+Keep track of your experiments, decisions, and results as you go. It'll make your writeup much easier, and it'll help you to figure out what worked and why.
+
+### Divide Up the Work
+Some of you may be better at (or more excited about) coding, running experiments, writing, or making figures. It's fine to divide things up that way, but everyone should understand the full project.
+
+### Pick Something You Care About
+You'll be spending a lot of time on this, so choose a project that you're curious about.
+
+---
+
+## Using AI
+
+You're encouraged to use ChatGPT, Claude, GitHub Copilot, etc. as much as you'd like. For example, you can use them to:
+- Implement things you haven't built before
+- Write data processing pipelines and boilerplate code
+- Debug tricky errors
+- Understand an unfamiliar library or paper
+- Brainstorm
+
+You must:
+- Take responsibility for whatever you turn in, and make sure that you understand it
+- Test and verify anything that AI writes for you
+- Keep track of what you use AI for, and tell me about it in your [AI disclaimer](#ai-disclaimer-statement)
+
+The [syllabus](https://context-lab.com/llm-course/syllabus/) has the full AI policy, including what happens if somebody doesn't follow it.
+
+---
+
+## Resources
+
+### Course Materials
+The assignments and lectures cover many of the techniques that you might want to use:
+- **Assignment 1 (ELIZA)**: Rule-based systems, pattern matching, conversation management
+- **Assignment 2 (SPAM)**: Classification, evaluation metrics, text preprocessing
+- **Assignment 3 (Wikipedia)**: Embeddings (LSA, Word2Vec, GloVe, Sentence-BERT, and others), clustering, dimensionality reduction (UMAP)
+- **Assignment 4 (Customer Service)**: Semantic search, retrieval, evaluating a retrieval system
+- **Assignment 5 (GPT)**: Model architectures, training from scratch, how transformers work
+
+### Key Libraries
+- Hugging Face Transformers (pre-trained models, tokenizers, fine-tuning pipelines)
+- Hugging Face Datasets (access to thousands of datasets)
+- OpenAI API / Anthropic API (access to GPT, Claude, and other commercial models)
+- LangChain (building LLM applications, chains, and agents)
+- FAISS / Pinecone (vector databases for retrieval systems)
+- PyTorch / TensorFlow (deep learning frameworks)
+- Weights & Biases / TensorBoard (experiment tracking and visualization)
+- Ollama (running open-source models locally)
+
+### Datasets
+- [Hugging Face Datasets](https://huggingface.co/datasets)
+- [Google Dataset Search](https://datasetsearch.research.google.com/)
+- [Kaggle Datasets](https://www.kaggle.com/datasets)
+- [Common Crawl](https://commoncrawl.org/)
+- [The Pile](https://pile.eleuther.ai/)
+
+### Papers
+- [arXiv cs.CL](https://arxiv.org/list/cs.CL/recent) (Computation and Language)
+- [arXiv cs.AI](https://arxiv.org/list/cs.AI/recent) (Artificial Intelligence)
+- [Hugging Face Trending Papers](https://huggingface.co/papers/trending) (the latest research with code; replaces Papers with Code)
+- [ACL Anthology](https://aclanthology.org/) (NLP conference papers)
+- [NeurIPS](https://neurips.cc/), [ICML](https://icml.cc/), [ICLR](https://iclr.cc/) (ML conferences)
+
+---
+
 ## Questions?
 
-If you have any questions about the project (or you're stuck, or you can't decide between two ideas), please ask me on Discord or come to my office hours. I'm looking forward to seeing what you come up with!
+Ask on our course Discord (it's also a good place to share ideas and find teammates), come to office hours, or send me an email. I'm happy to talk about project ideas, problems you're stuck on, or what you have so far. I encourage you to discuss your ideas with other teams, too. I'm looking forward to seeing what you come up with!
