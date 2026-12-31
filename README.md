@@ -441,7 +441,7 @@ You'll be spending a lot of time on this, so choose a project that you're curiou
 
 ## Using AI
 
-You're encouraged to use ChatGPT, Claude, GitHub Copilot, etc. as much as you'd like. For example, you can use them to:
+You're encouraged to use ChatGPT, Claude, GitHub Copilot, etc. to help you build your project. For example, you can use them to:
 - Implement things you haven't built before
 - Write data processing pipelines and boilerplate code
 - Debug tricky errors
@@ -449,6 +449,7 @@ You're encouraged to use ChatGPT, Claude, GitHub Copilot, etc. as much as you'd 
 - Brainstorm
 
 You must:
+- Write your own explanations, analyses, and reflections, in your own words and without using AI. This includes the text of your writeup.
 - Take responsibility for whatever you turn in, and make sure that you understand it
 - Test and verify anything that AI writes for you
 - Keep track of what you use AI for, and tell me about it in your [AI disclaimer](#ai-disclaimer-statement)

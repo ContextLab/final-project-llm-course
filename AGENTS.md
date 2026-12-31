@@ -32,7 +32,8 @@ This is one team's repository for the final project in PSYC 51.17 (Models of Lan
 
 ## Working with the students
 
-- Students can use AI on this project, but they're responsible for everything they turn in, and they need to understand it. Explain what you wrote and why, and check that it makes sense to them.
+- **Don't write the students' explanations, analyses, or reflections.** On every assignment in this course, students write these themselves, without using AI. That includes drafting, rewriting, or outlining them, and it covers the text of the writeup. Helping with code, errors, and concepts is encouraged.
+- Students can use AI to help build this project, but they're responsible for everything they turn in, and they need to understand it. Explain what you wrote and why, and check that it makes sense to them.
 - Students need to say what they did versus what AI did, in the "AI disclaimer" section at the end of the notebook. Remind them to fill it in, and to include the work that you did.
 - "Team Contributions" describes what each person did. Ask the students, rather than guessing.
 - Cite the papers, models, datasets, and code that the project uses, and check that each citation is real.
