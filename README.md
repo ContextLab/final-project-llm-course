@@ -367,6 +367,7 @@ Your notebook must run in Google Colab. Please test it in a fresh Colab session 
 - Use open-source models (e.g., from Hugging Face). If your project needs an API key, explain how to get one. (Please don't put the key itself in your notebook!)
 - For large models, use quantized versions or API access
 - Keep Colab's limits in mind (e.g., RAM and GPU availability). You can use `!nvidia-smi` to check which GPU you have.
+- If your project is too big for Colab, you can run parts of it on Hugging Face's computers using clustrix, like you did in [Assignment 3](https://contextlab.github.io/llm-course/assignments/assignment-3/#running-it-on-hugging-face). (This is optional, and it won't change your grade. Your notebook still needs to run in Colab.) Your team will have its own group, and you can spend up to $5 on this project. Since you'll be in more than one group by then, `"auto"` won't know which one to use. In the widget, click **Find my groups** and choose your team's group. Please set a time limit on every job. [Assignment 5](https://contextlab.github.io/llm-course/assignments/assignment-5/#training-a-bigger-model-optional) has an example that uses a GPU.
 
 **Reproducibility:**
 - Set random seeds
