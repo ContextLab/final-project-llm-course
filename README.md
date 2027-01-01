@@ -32,7 +32,7 @@ By the end of this project, you will be able to:
 
 ## Project Scope
 
-Plan on roughly 15-20 hours per person per week over the three weeks (Weeks 7-10). The actual time will depend on your background and on what you decide to do.
+Plan on roughly 30 hours per person in total, spread out over the three weeks (Weeks 7-10). The actual time will depend on your background and on what you decide to do.
 
 ### Scale and Ambition
 
