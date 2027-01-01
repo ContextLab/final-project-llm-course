@@ -12,7 +12,7 @@
 
 For the problem sets, I chose the questions. For the final project, you do! You'll work in a team of 2-3 students to build something, test something, or figure something out about language models. You could come up with a new application, replicate and extend a published study, try out a new model or training method, or carefully evaluate what existing models can (and can't) do.
 
-I'd like you to be ambitious. A few years ago, most of the projects listed on this page would have been too big for a student team to finish in three weeks. With AI tools like Claude, ChatGPT, and GitHub Copilot to help you write and debug your code, they're realistic. My hope is that you'll pick a question you actually care about, and that you'll end up with something you'd want to show to other people.
+I'd like you to be ambitious. A few years ago, most of the projects listed on this page would have been too big for a student team to finish in three weeks. With AI tools like Claude, ChatGPT, and Gemini to help you write and debug your code, they're realistic. My hope is that you'll pick a question you actually care about, and that you'll end up with something you'd want to show to other people.
 
 You'll have three weeks to work on your project (February 15 to March 8, Weeks 7-10). By the end you'll turn in a notebook with your code and results, a short writeup, and a video that we'll watch together in class.
 
@@ -22,7 +22,7 @@ By the end of this project, you will be able to:
 
 - Connect ideas from across the course, from rule-based systems (ELIZA) to transformers (GPT), and from embeddings to fine-tuning
 - Design and carry out research: come up with questions, choose methods, implement them, and evaluate what you find
-- Work with LLM tools and frameworks, such as Hugging Face, the OpenAI and Anthropic APIs, and PyTorch
+- Work with LLM tools and frameworks, such as Hugging Face, the OpenAI, Anthropic, and Gemini APIs, and PyTorch
 - Use AI tools to take on a bigger project than you could otherwise finish in the time you have
 - Explain technical work using code, figures, a video, and a written report
 - Think critically about AI, including its limitations, biases, ethical implications, and effects on society
@@ -32,7 +32,7 @@ By the end of this project, you will be able to:
 
 ## Project Scope
 
-Plan on roughly 15-20 hours per person per week over the three weeks (Weeks 7-10). The actual time will depend on your background and on what you decide to do.
+Plan on roughly 30 hours per person in total, spread out over the three weeks (Weeks 7-10). The actual time will depend on your background and on what you decide to do.
 
 ### Scale and Ambition
 
@@ -123,6 +123,12 @@ Study a question about AI safety, bias, fairness, or how AI affects society.
 ## Project Ideas
 
 Here are 22 ideas to get you started. You can use one of these, combine a few of them, or come up with something entirely different.
+
+If you're not sure where to start, try a few of the [course demos](https://context-lab.com/llm-course/demos/). Seeing where a model goes wrong is a good way to find a question. For example:
+
+- The [RAG demo](https://context-lab.com/llm-course/demos/rag/) has a set of experiments under the question box, and most of them show a way that retrieval fails. (Ideas 1-3)
+- Activity 4 of the [GPT playground](https://context-lab.com/llm-course/demos/gpt-playground/) tests how many examples a model needs to pick up a pattern, and activity 5 compares a model before and after instruction tuning. (Ideas 7 and 20)
+- Part 5 of the [attention demo](https://context-lab.com/llm-course/demos/attention/) shows why attention isn't always a good explanation of what a model is doing. (Idea 19)
 
 ### RAG and Retrieval Systems
 
@@ -364,7 +370,7 @@ Your notebook must run in Google Colab. Please test it in a fresh Colab session 
 - Describe any steps that need to be done by hand
 
 **Models:**
-- Use open-source models (e.g., from Hugging Face). If your project needs an API key, explain how to get one. (Please don't put the key itself in your notebook!)
+- Use open-source models if you can (e.g., from Hugging Face). If your project needs an API key instead, explain how to get one. (Please don't put the key itself in your notebook!)
 - For large models, use quantized versions or API access
 - Keep Colab's limits in mind (e.g., RAM and GPU availability). You can use `!nvidia-smi` to check which GPU you have.
 - If your project is too big for Colab, you can run parts of it on Hugging Face's computers using clustrix, like you did in [Assignment 3](https://contextlab.github.io/llm-course/assignments/assignment-3/#running-it-on-hugging-face). (This is optional, and it won't change your grade. Your notebook still needs to run in Colab.) Your team will have its own group, and you can spend up to $5 on this project. Since you'll be in more than one group by then, `"auto"` won't know which one to use. In the widget, click **Find my groups** and choose your team's group. Please set a time limit on every job. [Assignment 5](https://contextlab.github.io/llm-course/assignments/assignment-5/#training-a-bigger-model-optional) has an example that uses a GPU.
@@ -405,9 +411,11 @@ Everyone on your team will receive the same grade. AI models help me score your 
 |-|-|-|
 | **Implementation** | 45% | Your project does what you say it does; it's ambitious enough, and uses ideas from the course correctly; the code is well-written and documented; somebody else could get the same results in Colab |
 | **Results and Analysis** | 25% | Well-designed and thorough experiments; appropriate metrics and baselines; what we learned from your results; careful thinking about the limitations, and about what your results mean |
-| **Presentation** | 15% | Clear and well-organized; holds the attention of (and makes sense to) somebody who hasn't thought about your topic before; covers everything listed [above](#2-presentation); everyone on your team contributed |
+| **Presentation** | 15% | Clear and well-organized; holds the attention of (and makes sense to) somebody who hasn't thought about your topic before; covers everything listed [above](#2-presentation); everyone on your team contributed to the video, and can answer a few questions about the project afterwards |
 | **Writeup** | 10% | Clear, concise, and well-structured; has all of the sections; enough detail and analysis; sources are cited properly |
 | **Teamwork and Collaboration** | 5% | Everyone made a real contribution; the pieces fit together; you worked well together |
+
+The scoring sheet that I'll use ([`presentation_rubric.pdf`](presentation_rubric.pdf)) is in your repository. It covers your whole project, not just the presentation.
 
 Please fill in the "Team Contributions" section at the end of your notebook. A sentence or two for each person is plenty, and it counts toward your teamwork score. I'll also look at what each of you pushed to GitHub. If two of you worked together on one computer, that won't show up on GitHub, so please tell me about it! If something isn't working on your team, please tell me (privately is fine) as early as you can, so that we can figure out what to do about it.
 
@@ -442,7 +450,7 @@ You'll be spending a lot of time on this, so choose a project that you're curiou
 
 ## Using AI
 
-You're encouraged to use ChatGPT, Claude, GitHub Copilot, etc. to help you build your project. For example, you can use them to:
+You're encouraged to use Claude, ChatGPT, Gemini, or any other AI tool (including models that run on your own computer) ([here's how to set one up](https://context-lab.com/llm-course/coding-agents/)) to help you build your project. For example, you can use them to:
 - Implement things you haven't built before
 - Write data processing pipelines and boilerplate code
 - Debug tricky errors
@@ -472,12 +480,12 @@ The assignments and lectures cover many of the techniques that you might want to
 ### Key Libraries
 - Hugging Face Transformers (pre-trained models, tokenizers, fine-tuning pipelines)
 - Hugging Face Datasets (access to thousands of datasets)
-- OpenAI API / Anthropic API (access to GPT, Claude, and other commercial models)
+- OpenAI, Anthropic, and Gemini APIs (access to GPT, Claude, and Gemini models)
 - LangChain (building LLM applications, chains, and agents)
 - FAISS / Pinecone (vector databases for retrieval systems)
 - PyTorch / TensorFlow (deep learning frameworks)
 - Weights & Biases / TensorBoard (experiment tracking and visualization)
-- Ollama (running open-source models locally)
+- [LM Studio](https://lmstudio.ai/) or [Ollama](https://ollama.com/) (running open-source models on your own computer)
 
 ### Datasets
 - [Hugging Face Datasets](https://huggingface.co/datasets)
